@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shop Sweet Delights cakes, pastries, tarts, cupcakes and macarons.">
+    <title>Our Treats | Sweet Delights</title>
+    <link rel="stylesheet" href="bakery.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">Sweet <span>Delights</span><b>.</b></a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="service.html">Services</a>
+        <a href="sales.html" aria-current="page">Our treats</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-tools">
+        <button id="theme-toggle" class="tool-button" type="button">🌙</button>
+        <button id="language-toggle" class="tool-button" type="button">FR 🇫🇷</button>
+        <a class="cart-link" href="panier.html">
+            🛒 Cart <b id="cart-count">0</b>
+        </a>
+    </div>
+</header>
+
+<main>
+    <section class="page-hero shop-hero">
+        <p class="eyebrow">A LITTLE TREAT GOES A LONG WAY</p>
+        <h1>Freshly baked favourites.</h1>
+        <p>
+            Browse our selection of cakes, pastries and sweet treats.
+            Find your favourite and add it to your basket.
+        </p>
+    </section>
+
+    <section class="catalogue-section" id="catalogue">
+        <div class="catalogue-heading">
+            <div>
+                <p class="eyebrow">THE SWEET COUNTER</p>
+                <h2>Find your favourite</h2>
+            </div>
+            <a class="custom-order-link" href="service.html">
+                Want a custom cake? →
+            </a>
+        </div>
+
+        <div class="shop-controls">
+            <label class="search-label">
+                <span>Search products</span>
+                <input
+                    id="searchInput"
+                    type="search"
+                    placeholder="Try tart or chocolate"
+                    aria-label="Search products">
+            </label>
+
+            <label>
+                <span>Category</span>
+                <select id="categoryFilter" aria-label="Filter by category">
+                    <option value="all">All categories</option>
+                    <option value="pies">Pies</option>
+                    <option value="cakes">Cakes</option>
+                    <option value="tarts">Tarts</option>
+                    <option value="cupcakes">Cupcakes</option>
+                    <option value="cheesecakes">Cheesecakes</option>
+                    <option value="macarons">Macarons</option>
+                    <option value="viennoiseries">Viennoiseries</option>
+                </select>
+            </label>
+
+            <label>
+                <span>Sort by</span>
+                <select id="sortProducts" aria-label="Sort products">
+                    <option value="default">Featured</option>
+                    <option value="price-low">Price: low to high</option>
+                    <option value="price-high">Price: high to low</option>
+                    <option value="name">Name: A to Z</option>
+                </select>
+            </label>
+        </div>
+
+        <div class="results-line">
+            <p id="resultsCount">Products</p>
+            <p>Freshly prepared with care ♡</p>
+        </div>
+
+        <div class="products-grid" id="productsContainer"></div>
+
+        <p id="noResults" hidden>
+            No products found. Try another search or category.
+        </p>
+    </section>
+</main>
+
+<!-- Product details modal -->
+<div class="product-modal" id="productModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+
+    <div class="modal-panel" role="dialog" aria-modal="true"
+         aria-labelledby="modalName">
+
+        <button class="modal-close" id="closeModal"
+                type="button" aria-label="Close">×</button>
+
+        <div class="modal-product-visual" id="modalVisual">🍰</div>
+
+        <div class="modal-product-info">
+            <p class="eyebrow" id="modalCategory"></p>
+            <h2 id="modalName"></h2>
+            <p id="modalDescription"></p>
+            <strong class="modal-price" id="modalPrice"></strong>
+            <button class="button button-dark" id="modalAddToCart"
+                    type="button">
+                Add to basket
+            </button>
+        </div>
+
+        <div class="related-section">
+            <h3>You may also like</h3>
+            <div class="related-grid" id="relatedProducts"></div>
+        </div>
+    </div>
+</div>
+
+<footer class="site-footer">
+    <a class="brand brand-footer" href="index.html">
+        Sweet <span>Delights</span><b>.</b>
+    </a>
+    <p>A little sweetness, made with love.</p>
+    <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="service.html">Services</a>
+        <a href="sales.html">Shop</a>
+        <a href="contact.html">Contact</a>
+    </div>
+    <small>© 2026 Sweet Delights. All rights reserved.</small>
+</footer>
+
+<script src="theme.js"></script>
+<script src="language.js"></script>
+<script src="sales.js"></script>
+</body>
+</html>

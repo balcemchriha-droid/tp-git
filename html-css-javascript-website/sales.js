@@ -152,7 +152,7 @@ function addToCart(product) {
             quantity: 1
         });
     }
-
+    saveCart(cart);
 }
 
 // Search, filter and sort products
